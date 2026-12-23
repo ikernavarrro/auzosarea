@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 iker-repo-daw
+Copyright (c) 2026 Reto-03 / Equipo-02: Asier, Aitor, Aaron, Iker
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
